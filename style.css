@@ -1,0 +1,49 @@
+
+.calculator-DashBoard{
+    background-color: white;
+}
+.Calculator{
+  background-color: aliceblue;
+  border: 1px solid;
+  width: 20vW;
+  height: 70vh;
+  margin: auto;
+  position: relative;
+  top: 100px;
+  display: grid;
+  gap: 5px;
+  padding: 10px;
+  outline: none;
+  
+  
+}
+.Calculator>.form-group{
+    display: flex;
+    gap: 5px;
+  
+    
+}
+.Calculator>.form-group> button{
+  width: 25%;
+  border: none;
+}
+.Calculator>.form-group> button:hover{
+    background-color: rgb(254, 255, 255);
+}
+
+.Calculator>.form-group> input{
+    width: 100%;
+    border: none;
+    text-align: end;
+    padding: 5px;
+    font-size: 20px;
+}
+.Calculator>.form-group> button.evaluate{
+    background-color: rgb(40, 40, 141);
+    color: white;
+    font-size: 30px;
+}
+
+.Calculator>.form-group> button.evaluate:hover{
+    background-color: rgb(64, 64, 204);
+}
